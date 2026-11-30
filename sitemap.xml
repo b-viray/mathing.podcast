@@ -1,27 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.mathingpodcast.com/episodes.html</loc>
-    <lastmod>2026-07-06T12:57:34.793Z</lastmod>
+    <loc>https://www.mathingpodcast.com/episodes/ep-108-rejection-and-feedback.html</loc>
+    <lastmod>2026-11-30T23:23:57.738Z</lastmod>
   </url>
   <url>
-    <loc>https://www.mathingpodcast.com/about.html</loc>
-    <lastmod>2026-07-06T12:57:34.793Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.mathingpodcast.com/episodes/ep-103-act-of-research.html</loc>
-    <lastmod>2026-07-06T12:57:34.793Z</lastmod>
+    <loc>https://www.mathingpodcast.com/episodes/ep-104-most-valuable-theorems.html</loc>
+    <lastmod>2026-11-30T23:23:57.738Z</lastmod>
   </url>
   <url>
     <loc>https://www.mathingpodcast.com/episodes/ep-101-solving-equations.html</loc>
-    <lastmod>2026-07-06T12:57:34.793Z</lastmod>
+    <lastmod>2026-11-30T23:23:57.738Z</lastmod>
   </url>
   <url>
-    <loc>https://www.mathingpodcast.com/episodes/ep-102-research-advice.html</loc>
-    <lastmod>2026-07-06T12:57:34.793Z</lastmod>
+    <loc>https://www.mathingpodcast.com/episodes/ep-106-to-ai-or-not-to-ai.html</loc>
+    <lastmod>2026-11-30T23:23:57.738Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mathingpodcast.com/episodes.html</loc>
+    <lastmod>2026-11-30T23:23:57.737Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mathingpodcast.com/about.html</loc>
+    <lastmod>2026-11-30T23:23:57.737Z</lastmod>
   </url>
   <url>
     <loc>https://www.mathingpodcast.com/index.html</loc>
-    <lastmod>2026-07-06T12:57:34.794Z</lastmod>
+    <lastmod>2026-11-30T23:23:57.739Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mathingpodcast.com/episodes/ep-102-research-advice.html</loc>
+    <lastmod>2026-11-30T23:23:57.738Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mathingpodcast.com/episodes/ep-103-act-of-research.html</loc>
+    <lastmod>2026-11-30T23:23:57.738Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mathingpodcast.com/episodes/ep-105-mathematical-atoms.html</loc>
+    <lastmod>2026-11-30T23:23:57.738Z</lastmod>
   </url>
 </urlset>

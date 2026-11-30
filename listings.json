@@ -2,6 +2,10 @@
   {
     "listing": "/episodes.html",
     "items": [
+      "/episodes/ep-108-rejection-and-feedback.html",
+      "/episodes/ep-106-to-ai-or-not-to-ai.html",
+      "/episodes/ep-105-mathematical-atoms.html",
+      "/episodes/ep-104-most-valuable-theorems.html",
       "/episodes/ep-103-act-of-research.html",
       "/episodes/ep-102-research-advice.html",
       "/episodes/ep-101-solving-equations.html"
@@ -10,6 +14,10 @@
   {
     "listing": "/index.html",
     "items": [
+      "/episodes/ep-108-rejection-and-feedback.html",
+      "/episodes/ep-106-to-ai-or-not-to-ai.html",
+      "/episodes/ep-105-mathematical-atoms.html",
+      "/episodes/ep-104-most-valuable-theorems.html",
       "/episodes/ep-103-act-of-research.html",
       "/episodes/ep-102-research-advice.html",
       "/episodes/ep-101-solving-equations.html"
